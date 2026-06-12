@@ -4,11 +4,11 @@ import { Home, ArrowLeft } from 'lucide-react'
 
 const NotFound = () => {
   return (
-    <div className="min-h-screen bg-[#060816] relative overflow-hidden">
+    <div className="min-h-screen bg-bg-surface relative overflow-hidden">
       {/* Background effects */}
       <div className="fixed inset-0 pointer-events-none">
-        <div className="absolute w-[600px] h-[600px] rounded-full bg-violet-600/10 blur-3xl" style={{ top: -200, left: -100 }} />
-        <div className="absolute w-[500px] h-[500px] rounded-full bg-cyan-600/10 blur-3xl" style={{ bottom: -100, right: -100 }} />
+        <div className="absolute w-[600px] h-[600px] rounded-full bg-accent/10 blur-3xl" style={{ top: -200, left: -100 }} />
+        <div className="absolute w-[500px] h-[500px] rounded-full bg-accent/10 blur-3xl" style={{ bottom: -100, right: -100 }} />
       </div>
 
       <div className="relative z-10 min-h-screen flex flex-col items-center justify-center px-6 text-center">
@@ -19,7 +19,7 @@ const NotFound = () => {
           className="mb-8"
         >
           <div className="text-[180px] md:text-[280px] font-black leading-none" style={{
-            background: 'linear-gradient(135deg, #8b5cf6 0%, #06b6d4 100%)',
+            background: 'linear-gradient(135deg, #00E5FF 0%, #00FFC8 100%)',
             WebkitBackgroundClip: 'text',
             WebkitTextFillColor: 'transparent',
           }}>
@@ -52,7 +52,7 @@ const NotFound = () => {
               onClick={() => window.history.back()}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.97 }}
-              className="inline-flex items-center gap-2 px-8 py-4 bg-white/5 border border-white/10 text-white rounded-full font-semibold hover:bg-white/10 transition"
+              className="inline-flex items-center gap-2 px-8 py-4 bg-bg-surface border border-white/10 text-white rounded-full font-semibold hover:bg-bg-surface transition"
             >
               <ArrowLeft className="w-5 h-5" />
               Go Back
@@ -67,7 +67,7 @@ const NotFound = () => {
           transition={{ delay: 0.4 }}
           className="mt-16 flex items-center gap-2 text-gray-500 text-sm"
         >
-          <div className="w-2 h-2 rounded-full bg-violet-500 animate-pulse" />
+          <div className="w-2 h-2 rounded-full bg-primary animate-pulse" />
           LaunchForge — Build hype before you ship
         </motion.div>
       </div>

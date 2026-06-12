@@ -7,11 +7,13 @@ export default {
   theme: {
     extend: {
       colors: {
-        'bg-deep': '#060816',
-        'bg-surface': '#0b1022',
+        primary: '#00E5FF',
+        accent: '#00FFC8',
+        'bg-deep': '#000000',
+        'bg-surface': '#0A1E28',
       },
       fontFamily: {
-        outfit: ['Outfit', 'sans-serif'],
+        sans: ['"Space Grotesk"', 'sans-serif'],
       },
     },
   },
